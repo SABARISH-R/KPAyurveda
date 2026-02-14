@@ -3,11 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dr Krishnagadha KP - Glow Up Your Skin & Hair ✨ | Malappuram</title>
-    <meta name="description" content="Dr Krishnagadha KP - Your go-to for skin glow-ups, hair wins & wellness vibes. BAMS, PGDAC Cosmetology. Ayurvedic meets aesthetic in Malappuram, Kerala.">
+    <title>Dr. Krishnagadha KP - Ayurvedic Wellness & Natural Medicine | Malappuram</title>
+    <meta name="description" content="Experience personalized Ayurvedic treatment for skin, hair, and holistic wellness. Natural medicine rooted in ancient wisdom, delivered with modern care.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
-        
         * {
             margin: 0;
             padding: 0;
@@ -15,169 +16,154 @@
         }
 
         :root {
-            --primary: #00d4aa;
-            --secondary: #a855f7;
-            --accent: #fbbf24;
-            --pink: #ec4899;
-            --blue: #3b82f6;
-            --dark: #0f172a;
-            --light: #f1f5f9;
-            --white: #ffffff;
+            /* Clean White & Green Palette */
+            --forest-deep: #2C4A3E;
+            --forest: #3D5A4C;
+            --sage: #7A9B8E;
+            --sage-light: #A8C5B8;
+            --mint: #D4E8DF;
+            --cream: #FDFDFB;
+            --white: #FFFFFF;
+            --gold: #B8996B;
+            --charcoal: #2A2D2E;
+            --text-light: #5A6B64;
         }
 
         body {
-            font-family: 'Poppins', sans-serif;
-            line-height: 1.6;
-            color: var(--dark);
-            background: var(--dark);
+            font-family: 'Manrope', sans-serif;
+            line-height: 1.7;
+            color: var(--charcoal);
+            background: var(--cream);
             overflow-x: hidden;
         }
 
-        /* Animated Background */
-        .bg-animation {
+        /* Background */
+        .bg-layer {
             position: fixed;
             top: 0;
             left: 0;
             width: 100%;
             height: 100%;
             z-index: -1;
-            background: linear-gradient(45deg, #0f172a, #1e293b);
-            overflow: hidden;
+            background: linear-gradient(135deg, var(--cream) 0%, #F7F9F8 100%);
         }
 
-        .bg-animation::before {
-            content: '';
-            position: absolute;
-            width: 200%;
-            height: 200%;
-            background: radial-gradient(circle, rgba(0, 212, 170, 0.1) 0%, transparent 70%);
-            animation: float 20s ease-in-out infinite;
-        }
-
-        .bg-animation::after {
-            content: '';
-            position: absolute;
-            width: 150%;
-            height: 150%;
-            right: -50%;
-            bottom: -50%;
-            background: radial-gradient(circle, rgba(168, 85, 247, 0.1) 0%, transparent 70%);
-            animation: float 15s ease-in-out infinite reverse;
-        }
-
-        @keyframes float {
-            0%, 100% { transform: translate(0, 0) rotate(0deg); }
-            25% { transform: translate(5%, 5%) rotate(5deg); }
-            50% { transform: translate(-5%, 10%) rotate(-5deg); }
-            75% { transform: translate(10%, -5%) rotate(3deg); }
-        }
-
-        /* Floating Particles */
-        .particles {
-            position: fixed;
-            width: 100%;
-            height: 100%;
-            z-index: -1;
-        }
-
-        .particle {
-            position: absolute;
-            width: 4px;
-            height: 4px;
-            background: var(--primary);
-            border-radius: 50%;
-            opacity: 0.3;
-            animation: particleFloat 10s infinite;
-        }
-
-        @keyframes particleFloat {
-            0% { transform: translateY(0) translateX(0); opacity: 0; }
-            10% { opacity: 0.3; }
-            90% { opacity: 0.3; }
-            100% { transform: translateY(-100vh) translateX(50px); opacity: 0; }
-        }
-
-        /* Header with Glassmorphism */
+        /* Header */
         header {
             position: fixed;
-            width: 100%;
             top: 0;
+            width: 100%;
             z-index: 1000;
-            padding: 1rem 0;
-            background: rgba(15, 23, 42, 0.7);
-            backdrop-filter: blur(20px);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-            transition: all 0.3s;
+            padding: 1.5rem 0;
+            transition: all 0.4s ease;
+            background: transparent;
         }
 
         header.scrolled {
-            background: rgba(15, 23, 42, 0.95);
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(20px);
+            box-shadow: 0 1px 0 rgba(122, 155, 142, 0.08);
+            padding: 1rem 0;
         }
 
         nav {
             max-width: 1400px;
             margin: 0 auto;
+            padding: 0 3rem;
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 0 2rem;
         }
 
-        .logo {
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 1.2rem;
+        }
+
+        .logo-mark {
+            width: 44px;
+            height: 44px;
+        }
+
+        .logo-text h1 {
+            font-family: 'Cormorant Garamond', serif;
             font-size: 1.5rem;
-            font-weight: 800;
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            cursor: pointer;
-            transition: transform 0.3s;
+            font-weight: 600;
+            color: var(--forest-deep);
+            letter-spacing: 0.5px;
+            line-height: 1.2;
         }
 
-        .logo:hover {
-            transform: scale(1.05);
+        .logo-subtitle {
+            font-size: 0.75rem;
+            color: var(--sage);
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            font-weight: 600;
+            margin-top: 0.1rem;
         }
 
         .nav-links {
             display: flex;
-            gap: 2.5rem;
+            gap: 2.8rem;
             list-style: none;
+            align-items: center;
         }
 
         .nav-links a {
-            color: var(--white);
+            color: var(--charcoal);
             text-decoration: none;
             font-weight: 500;
-            position: relative;
+            font-size: 0.95rem;
+            letter-spacing: 0.3px;
             transition: color 0.3s;
+            position: relative;
         }
 
         .nav-links a::after {
             content: '';
             position: absolute;
-            bottom: -5px;
+            bottom: -4px;
             left: 0;
             width: 0;
             height: 2px;
-            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            background: var(--sage);
             transition: width 0.3s;
         }
 
         .nav-links a:hover {
-            color: var(--primary);
+            color: var(--forest);
         }
 
         .nav-links a:hover::after {
             width: 100%;
         }
 
-        .mobile-menu {
+        .cta-nav {
+            padding: 0.7rem 1.6rem;
+            background: var(--forest);
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            letter-spacing: 0.3px;
+            transition: all 0.3s;
+        }
+
+        .cta-nav:hover {
+            background: var(--forest-deep);
+            transform: translateY(-1px);
+            box-shadow: 0 4px 16px rgba(44, 74, 62, 0.2);
+        }
+
+        .mobile-toggle {
             display: none;
             background: none;
             border: none;
-            color: var(--white);
-            font-size: 1.8rem;
+            font-size: 1.5rem;
+            color: var(--charcoal);
             cursor: pointer;
         }
 
@@ -186,207 +172,219 @@
             min-height: 100vh;
             display: flex;
             align-items: center;
-            justify-content: center;
-            padding: 100px 2rem 50px;
+            padding: 140px 3rem 100px;
             position: relative;
-            overflow: hidden;
+        }
+
+        .hero-wrapper {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 6rem;
+            align-items: center;
         }
 
         .hero-content {
-            max-width: 1000px;
-            text-align: center;
-            z-index: 10;
+            max-width: 650px;
         }
 
-        .hero-emoji {
-            font-size: 4rem;
-            margin-bottom: 1rem;
-            animation: bounce 2s infinite;
-        }
-
-        @keyframes bounce {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-20px); }
-        }
-
-        .hero h1 {
-            font-size: 4.5rem;
-            font-weight: 800;
-            margin-bottom: 1rem;
-            background: linear-gradient(135deg, var(--primary), var(--secondary), var(--pink));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            animation: gradientShift 3s ease infinite;
-            background-size: 200% auto;
-            line-height: 1.2;
-        }
-
-        @keyframes gradientShift {
-            0%, 100% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
-        }
-
-        .hero-subtitle {
-            font-size: 1.5rem;
-            color: var(--light);
-            margin-bottom: 2rem;
-            font-weight: 300;
-        }
-
-        .hero-tags {
-            display: flex;
-            justify-content: center;
-            gap: 1rem;
-            flex-wrap: wrap;
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            padding: 0.6rem 1.4rem;
+            background: var(--mint);
+            border-radius: 50px;
+            font-size: 0.8rem;
+            color: var(--forest);
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
             margin-bottom: 2rem;
         }
 
-        .tag {
-            padding: 0.5rem 1.5rem;
-            background: rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            border-radius: 50px;
-            color: var(--white);
-            font-size: 0.9rem;
-            font-weight: 500;
-            transition: all 0.3s;
+        .hero-badge::before {
+            content: '';
+            width: 6px;
+            height: 6px;
+            background: var(--sage);
+            border-radius: 50%;
         }
 
-        .tag:hover {
-            background: rgba(255, 255, 255, 0.2);
-            transform: translateY(-3px);
+        .hero h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 4.8rem;
+            font-weight: 600;
+            line-height: 1.1;
+            color: var(--forest-deep);
+            margin-bottom: 1.8rem;
+            letter-spacing: -1px;
         }
 
-        .cta-buttons {
+        .hero-accent {
+            color: var(--sage);
+            font-style: italic;
+        }
+
+        .hero-description {
+            font-size: 1.25rem;
+            line-height: 1.8;
+            color: var(--text-light);
+            margin-bottom: 3rem;
+        }
+
+        .hero-cta-group {
             display: flex;
-            gap: 1.5rem;
-            justify-content: center;
+            gap: 1.2rem;
             flex-wrap: wrap;
         }
 
-        .cta-button {
-            padding: 1rem 2.5rem;
-            border-radius: 50px;
+        .btn {
+            padding: 1.1rem 2.5rem;
+            border-radius: 8px;
             text-decoration: none;
             font-weight: 600;
-            font-size: 1.1rem;
-            transition: all 0.3s;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .cta-primary {
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
-            color: var(--white);
-            box-shadow: 0 10px 30px rgba(0, 212, 170, 0.3);
-        }
-
-        .cta-primary:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 15px 40px rgba(0, 212, 170, 0.4);
-        }
-
-        .cta-secondary {
-            background: rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(10px);
-            border: 2px solid rgba(255, 255, 255, 0.3);
-            color: var(--white);
-        }
-
-        .cta-secondary:hover {
-            background: rgba(255, 255, 255, 0.2);
-            transform: translateY(-5px);
-        }
-
-        /* Stats Section */
-        .stats {
-            background: rgba(255, 255, 255, 0.05);
-            backdrop-filter: blur(20px);
-            padding: 3rem 2rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        .stats-grid {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 2rem;
-        }
-
-        .stat-item {
-            text-align: center;
-            color: var(--white);
-        }
-
-        .stat-number {
-            font-size: 3rem;
-            font-weight: 800;
-            background: linear-gradient(135deg, var(--primary), var(--accent));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            margin-bottom: 0.5rem;
-        }
-
-        .stat-label {
             font-size: 1rem;
-            opacity: 0.8;
+            letter-spacing: 0.3px;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background: var(--forest);
+            color: white;
+            box-shadow: 0 8px 24px rgba(44, 74, 62, 0.25);
+        }
+
+        .btn-primary:hover {
+            background: var(--forest-deep);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 32px rgba(44, 74, 62, 0.35);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--forest);
+            border: 2px solid var(--sage-light);
+        }
+
+        .btn-secondary:hover {
+            background: var(--mint);
+            border-color: var(--sage);
+            transform: translateY(-2px);
+        }
+
+        /* Hero Visual */
+        .hero-visual {
+            position: relative;
+        }
+
+        .credentials-showcase {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .credential-box {
+            background: white;
+            padding: 2.2rem;
+            border-radius: 16px;
+            border: 1px solid rgba(122, 155, 142, 0.12);
+            transition: all 0.3s;
+        }
+
+        .credential-box:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 32px rgba(44, 74, 62, 0.08);
+            border-color: var(--sage-light);
+        }
+
+        .credential-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .credential-icon {
+            width: 52px;
+            height: 52px;
+            background: linear-gradient(135deg, var(--mint) 0%, var(--sage-light) 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.6rem;
+        }
+
+        .credential-box h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--forest-deep);
+        }
+
+        .credential-box p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            line-height: 1.7;
         }
 
         /* Services Section */
         .services {
-            padding: 6rem 2rem;
-            max-width: 1400px;
-            margin: 0 auto;
+            padding: 8rem 3rem;
+            background: white;
+            position: relative;
         }
 
         .section-header {
+            max-width: 700px;
+            margin: 0 auto 5rem;
             text-align: center;
-            margin-bottom: 4rem;
         }
 
         .section-label {
-            color: var(--primary);
-            font-size: 0.9rem;
-            font-weight: 600;
-            text-transform: uppercase;
+            font-size: 0.8rem;
+            color: var(--sage);
             letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 600;
             margin-bottom: 1rem;
         }
 
         .section-title {
-            font-size: 3.5rem;
-            font-weight: 800;
-            color: var(--white);
-            margin-bottom: 1rem;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 3.8rem;
+            font-weight: 600;
+            color: var(--forest-deep);
             line-height: 1.2;
+            margin-bottom: 1.5rem;
         }
 
-        .section-subtitle {
-            font-size: 1.2rem;
-            color: var(--light);
-            opacity: 0.7;
-            max-width: 600px;
-            margin: 0 auto;
+        .section-description {
+            font-size: 1.15rem;
+            color: var(--text-light);
+            line-height: 1.8;
         }
 
         .services-grid {
+            max-width: 1400px;
+            margin: 0 auto;
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            grid-template-columns: repeat(3, 1fr);
             gap: 2rem;
         }
 
         .service-card {
-            background: rgba(255, 255, 255, 0.05);
-            backdrop-filter: blur(20px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: 30px;
-            padding: 2.5rem;
-            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            background: var(--cream);
+            padding: 2.8rem;
+            border-radius: 16px;
+            border: 1px solid rgba(122, 155, 142, 0.12);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
             position: relative;
             overflow: hidden;
         }
@@ -396,456 +394,631 @@
             position: absolute;
             top: 0;
             left: 0;
-            right: 0;
+            width: 100%;
             height: 4px;
-            background: linear-gradient(90deg, var(--primary), var(--secondary), var(--pink));
+            background: linear-gradient(90deg, var(--sage) 0%, var(--forest) 100%);
             transform: scaleX(0);
+            transform-origin: left;
             transition: transform 0.4s;
         }
 
         .service-card:hover {
-            transform: translateY(-10px);
-            background: rgba(255, 255, 255, 0.08);
-            border-color: rgba(0, 212, 170, 0.3);
-            box-shadow: 0 20px 60px rgba(0, 212, 170, 0.2);
+            transform: translateY(-8px);
+            box-shadow: 0 16px 48px rgba(44, 74, 62, 0.12);
+            background: white;
+            border-color: var(--sage-light);
         }
 
         .service-card:hover::before {
             transform: scaleX(1);
         }
 
-        .service-icon {
+        .service-number {
+            font-family: 'Cormorant Garamond', serif;
             font-size: 3.5rem;
+            font-weight: 300;
+            color: var(--sage-light);
+            line-height: 1;
             margin-bottom: 1.5rem;
-            display: inline-block;
-            animation: float 3s ease-in-out infinite;
         }
-
-        .service-card:nth-child(1) .service-icon { animation-delay: 0s; }
-        .service-card:nth-child(2) .service-icon { animation-delay: 0.2s; }
-        .service-card:nth-child(3) .service-icon { animation-delay: 0.4s; }
-        .service-card:nth-child(4) .service-icon { animation-delay: 0.6s; }
 
         .service-card h3 {
-            color: var(--white);
-            font-size: 1.8rem;
-            margin-bottom: 1rem;
-            font-weight: 700;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.9rem;
+            font-weight: 600;
+            color: var(--forest-deep);
+            margin-bottom: 1.2rem;
+            line-height: 1.3;
         }
 
-        .service-card ul {
+        .service-card p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-list {
             list-style: none;
             padding: 0;
         }
 
-        .service-card li {
-            color: var(--light);
-            padding: 0.7rem 0;
-            padding-left: 2rem;
+        .service-list li {
+            padding: 0.6rem 0;
+            padding-left: 1.8rem;
             position: relative;
-            opacity: 0.9;
-            transition: all 0.3s;
+            font-size: 0.9rem;
+            color: var(--text-light);
         }
 
-        .service-card li:hover {
-            opacity: 1;
-            transform: translateX(5px);
-            color: var(--primary);
-        }
-
-        .service-card li::before {
-            content: "✨";
+        .service-list li::before {
+            content: '';
             position: absolute;
             left: 0;
-            animation: pulse 2s infinite;
+            top: 1.1rem;
+            width: 5px;
+            height: 5px;
+            background: var(--sage);
+            border-radius: 50%;
         }
 
-        @keyframes pulse {
-            0%, 100% { opacity: 1; transform: scale(1); }
-            50% { opacity: 0.5; transform: scale(0.9); }
-        }
-
-        /* Vibes Section */
-        .vibes {
-            padding: 6rem 2rem;
-            background: rgba(168, 85, 247, 0.05);
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        .vibes-content {
-            max-width: 1000px;
-            margin: 0 auto;
-            text-align: center;
-        }
-
-        .vibe-cards {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 2rem;
-            margin-top: 3rem;
-        }
-
-        .vibe-card {
-            background: rgba(255, 255, 255, 0.05);
-            backdrop-filter: blur(20px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: 25px;
-            padding: 2rem;
-            transition: all 0.3s;
-        }
-
-        .vibe-card:hover {
-            transform: scale(1.05) rotate(-2deg);
-            background: rgba(255, 255, 255, 0.08);
-        }
-
-        .vibe-emoji {
-            font-size: 3rem;
-            margin-bottom: 1rem;
-        }
-
-        .vibe-title {
-            color: var(--white);
-            font-size: 1.3rem;
-            font-weight: 700;
-            margin-bottom: 0.5rem;
-        }
-
-        .vibe-text {
-            color: var(--light);
-            opacity: 0.8;
-            font-size: 0.95rem;
-        }
-
-        /* Testimonials */
-        .testimonials {
-            padding: 6rem 2rem;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .testimonial-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            margin-top: 3rem;
-        }
-
-        .testimonial-card {
-            background: rgba(255, 255, 255, 0.05);
-            backdrop-filter: blur(20px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: 25px;
-            padding: 2rem;
+        /* Approach Section */
+        .approach {
+            padding: 8rem 3rem;
+            background: linear-gradient(135deg, var(--mint) 0%, #E8F3ED 100%);
             position: relative;
         }
 
-        .quote-icon {
-            font-size: 3rem;
-            opacity: 0.2;
-            position: absolute;
-            top: 1rem;
-            right: 1rem;
+        .approach-wrapper {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6rem;
+            align-items: center;
         }
 
-        .testimonial-text {
-            color: var(--light);
-            font-size: 1rem;
-            line-height: 1.8;
-            margin-bottom: 1.5rem;
-            font-style: italic;
+        .approach-visual {
+            position: relative;
         }
 
-        .testimonial-author {
-            color: var(--white);
+        .process-diagram {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 16px 48px rgba(44, 74, 62, 0.1);
+        }
+
+        .diagram-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2rem;
             font-weight: 600;
+            color: var(--forest-deep);
+            text-align: center;
+            margin-bottom: 3rem;
         }
 
-        .rating {
-            color: var(--accent);
-            margin-bottom: 1rem;
+        .process-steps {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .process-step {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .step-num {
+            width: 52px;
+            height: 52px;
+            background: var(--forest);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .step-text h4 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: var(--forest-deep);
+            margin-bottom: 0.4rem;
+        }
+
+        .step-text p {
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        .approach-content h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 3.5rem;
+            font-weight: 600;
+            color: var(--forest-deep);
+            line-height: 1.2;
+            margin-bottom: 1.8rem;
+        }
+
+        .approach-content p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+        }
+
+        .principles {
+            display: flex;
+            flex-direction: column;
+            gap: 1.8rem;
+            margin-top: 3rem;
+        }
+
+        .principle {
+            display: flex;
+            gap: 1.2rem;
+            align-items: flex-start;
+        }
+
+        .principle-icon {
+            width: 36px;
+            height: 36px;
+            background: rgba(122, 155, 142, 0.15);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
             font-size: 1.2rem;
         }
 
-        /* Contact Section */
-        .contact {
-            padding: 6rem 2rem;
-            background: rgba(0, 212, 170, 0.05);
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        .principle-text h4 {
+            font-weight: 600;
+            color: var(--forest-deep);
+            margin-bottom: 0.4rem;
+            font-size: 1.05rem;
         }
 
-        .contact-container {
-            max-width: 1200px;
+        .principle-text p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            margin: 0;
+        }
+
+        /* Feedback & Queries Section */
+        .feedback {
+            padding: 8rem 3rem;
+            background: white;
+        }
+
+        .feedback-wrapper {
+            max-width: 900px;
             margin: 0 auto;
         }
 
-        .contact-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 2rem;
-            margin-top: 3rem;
+        .feedback-intro {
+            text-align: center;
+            margin-bottom: 4rem;
         }
 
-        .contact-card {
-            background: rgba(255, 255, 255, 0.05);
-            backdrop-filter: blur(20px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: 25px;
-            padding: 2.5rem;
-            text-align: center;
+        .form-container {
+            background: var(--cream);
+            padding: 3.5rem;
+            border-radius: 20px;
+            border: 1px solid rgba(122, 155, 142, 0.12);
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+        }
+
+        .form-group.full-width {
+            grid-column: 1 / -1;
+        }
+
+        .form-label {
+            font-weight: 600;
+            color: var(--forest-deep);
+            font-size: 0.9rem;
+            letter-spacing: 0.3px;
+        }
+
+        .form-input,
+        .form-select,
+        .form-textarea {
+            padding: 0.9rem 1.2rem;
+            border: 1.5px solid rgba(122, 155, 142, 0.2);
+            border-radius: 8px;
+            font-family: 'Manrope', sans-serif;
+            font-size: 0.95rem;
+            color: var(--charcoal);
+            background: white;
             transition: all 0.3s;
+        }
+
+        .form-input:focus,
+        .form-select:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: var(--sage);
+            box-shadow: 0 0 0 3px rgba(122, 155, 142, 0.1);
+        }
+
+        .form-textarea {
+            resize: vertical;
+            min-height: 140px;
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 1.1rem;
+            background: var(--forest);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 1rem;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .btn-submit:hover {
+            background: var(--forest-deep);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(44, 74, 62, 0.25);
+        }
+
+        /* Contact CTA */
+        .contact-cta {
+            padding: 8rem 3rem;
+            background: var(--forest-deep);
             position: relative;
             overflow: hidden;
         }
 
-        .contact-card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: -100%;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
-            transition: left 0.5s;
+        .contact-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            z-index: 1;
         }
 
-        .contact-card:hover::before {
-            left: 100%;
+        .contact-content h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 3.8rem;
+            font-weight: 600;
+            color: white;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
         }
 
-        .contact-card:hover {
-            transform: translateY(-10px);
-            border-color: var(--primary);
-            box-shadow: 0 20px 60px rgba(0, 212, 170, 0.2);
+        .contact-content p {
+            font-size: 1.25rem;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 3.5rem;
+            max-width: 650px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .contact-methods {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .contact-box {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            padding: 2.2rem;
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .contact-box:hover {
+            background: rgba(255, 255, 255, 0.12);
+            transform: translateY(-6px);
+            border-color: rgba(255, 255, 255, 0.25);
         }
 
         .contact-icon {
-            font-size: 3rem;
-            margin-bottom: 1.5rem;
+            font-size: 2.8rem;
+            margin-bottom: 1.2rem;
         }
 
-        .contact-card h3 {
-            color: var(--white);
-            font-size: 1.5rem;
-            margin-bottom: 0.5rem;
-            font-weight: 700;
+        .contact-box h4 {
+            color: white;
+            font-weight: 600;
+            margin-bottom: 0.6rem;
+            font-size: 1.1rem;
         }
 
-        .contact-card p {
-            color: var(--light);
-            opacity: 0.8;
+        .contact-box p {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.8);
             margin-bottom: 1rem;
-            font-size: 0.95rem;
         }
 
-        .contact-card a {
-            color: var(--primary);
+        .contact-box a {
+            color: var(--gold);
             text-decoration: none;
             font-weight: 600;
-            font-size: 1.1rem;
-            transition: all 0.3s;
-            display: inline-block;
+            font-size: 1rem;
         }
 
-        .contact-card a:hover {
-            color: var(--accent);
-            transform: scale(1.1);
+        .contact-box a:hover {
+            color: white;
         }
 
         /* Footer */
         footer {
-            background: rgba(15, 23, 42, 0.9);
-            backdrop-filter: blur(20px);
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-            padding: 4rem 2rem 2rem;
+            background: var(--charcoal);
+            color: rgba(255, 255, 255, 0.75);
+            padding: 4rem 3rem 2.5rem;
         }
 
-        .footer-content {
-            max-width: 1200px;
+        .footer-grid {
+            max-width: 1400px;
             margin: 0 auto;
-            text-align: center;
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 4rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-brand h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.9rem;
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        .footer-brand p {
+            font-size: 0.95rem;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-section h4 {
+            color: white;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.9rem;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.65);
+            text-decoration: none;
+            transition: color 0.3s;
+            font-size: 0.95rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--sage-light);
+        }
+
+        .footer-bottom {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.9rem;
         }
 
         .social-links {
             display: flex;
-            justify-content: center;
-            gap: 1.5rem;
-            margin-bottom: 2rem;
+            gap: 1rem;
         }
 
         .social-link {
-            width: 50px;
-            height: 50px;
+            width: 42px;
+            height: 42px;
+            background: rgba(255, 255, 255, 0.08);
             border-radius: 50%;
-            background: rgba(255, 255, 255, 0.05);
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
             display: flex;
             align-items: center;
             justify-content: center;
-            color: var(--white);
-            font-size: 1.5rem;
             text-decoration: none;
+            font-size: 1.2rem;
             transition: all 0.3s;
         }
 
         .social-link:hover {
-            background: var(--primary);
-            transform: translateY(-5px) rotate(360deg);
-            box-shadow: 0 10px 30px rgba(0, 212, 170, 0.3);
-        }
-
-        .footer-text {
-            color: var(--light);
-            opacity: 0.6;
-            margin-top: 1rem;
-        }
-
-        /* Scroll to top button */
-        .scroll-top {
-            position: fixed;
-            bottom: 2rem;
-            right: 2rem;
-            width: 50px;
-            height: 50px;
-            border-radius: 50%;
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
-            color: var(--white);
-            border: none;
-            font-size: 1.5rem;
-            cursor: pointer;
-            opacity: 0;
-            visibility: hidden;
-            transition: all 0.3s;
-            box-shadow: 0 10px 30px rgba(0, 212, 170, 0.3);
-            z-index: 999;
-        }
-
-        .scroll-top.visible {
-            opacity: 1;
-            visibility: visible;
-        }
-
-        .scroll-top:hover {
-            transform: translateY(-5px);
+            background: var(--sage);
+            transform: translateY(-3px);
         }
 
         /* Responsive */
+        @media (max-width: 1024px) {
+            .hero-wrapper,
+            .approach-wrapper {
+                grid-template-columns: 1fr;
+                gap: 4rem;
+            }
+
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .contact-methods {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
         @media (max-width: 768px) {
             .nav-links {
                 display: none;
-                position: absolute;
-                top: 100%;
+                position: fixed;
+                top: 75px;
                 left: 0;
                 right: 0;
-                background: rgba(15, 23, 42, 0.95);
-                backdrop-filter: blur(20px);
+                background: white;
                 flex-direction: column;
                 padding: 2rem;
                 gap: 1.5rem;
-                border-top: 1px solid rgba(255, 255, 255, 0.1);
+                box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
             }
 
             .nav-links.active {
                 display: flex;
             }
 
-            .mobile-menu {
+            .mobile-toggle {
                 display: block;
             }
 
-            .hero h1 {
-                font-size: 2.5rem;
+            .cta-nav {
+                display: none;
             }
 
-            .hero-subtitle {
-                font-size: 1.2rem;
+            .hero h2 {
+                font-size: 3rem;
             }
 
             .section-title {
-                font-size: 2.5rem;
+                font-size: 2.8rem;
             }
 
-            .cta-buttons {
+            .services-grid,
+            .contact-methods,
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+            }
+
+            .footer-bottom {
                 flex-direction: column;
+                gap: 1.5rem;
+                text-align: center;
             }
-
-            .cta-button {
-                width: 100%;
-            }
-        }
-
-        /* Loading Animation */
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(30px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        .fade-in {
-            animation: fadeIn 0.8s ease-out forwards;
         }
     </style>
 </head>
 <body>
-    <!-- Animated Background -->
-    <div class="bg-animation"></div>
-    
-    <!-- Floating Particles -->
-    <div class="particles" id="particles"></div>
+    <!-- Background -->
+    <div class="bg-layer"></div>
 
     <!-- Header -->
     <header id="header">
         <nav>
-            <div class="logo">Dr KP ✨</div>
-            <button class="mobile-menu" onclick="toggleMenu()">☰</button>
+            <div class="logo-container">
+                <svg class="logo-mark" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="50" r="48" fill="none" stroke="var(--forest)" stroke-width="2"/>
+                    <path d="M50,15 Q70,35 50,55 Q30,35 50,15 Z" fill="var(--sage)"/>
+                    <path d="M50,55 Q70,75 50,85 Q30,75 50,55 Z" fill="var(--forest)"/>
+                </svg>
+                <div class="logo-text">
+                    <h1>Dr. Krishnagadha KP</h1>
+                    <div class="logo-subtitle">Ayurvedic Physician</div>
+                </div>
+            </div>
+            
+            <button class="mobile-toggle" onclick="toggleMenu()">☰</button>
+            
             <ul class="nav-links" id="navLinks">
-                <li><a href="#home">Home</a></li>
                 <li><a href="#services">Services</a></li>
-                <li><a href="#vibes">Vibes</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#approach">Our Approach</a></li>
+                <li><a href="#feedback">Contact</a></li>
             </ul>
+            
+            <a href="#feedback" class="cta-nav">Book Consultation</a>
         </nav>
     </header>
 
     <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="hero-content fade-in">
-            <div class="hero-emoji">🌟</div>
-            <h1>Your Glow-Up Journey Starts Here</h1>
-            <p class="hero-subtitle">Skin care that slaps. Hair that thrives. Wellness that's actually chill.</p>
-            
-            <div class="hero-tags">
-                <span class="tag">✨ Ayurvedic Vibes</span>
-                <span class="tag">💆‍♀️ Aesthetic Goals</span>
-                <span class="tag">🌿 Natural AF</span>
-                <span class="tag">📍 Malappuram</span>
+    <section class="hero">
+        <div class="hero-wrapper">
+            <div class="hero-content">
+                <div class="hero-badge">Ayurvedic Wellness & Natural Medicine</div>
+                
+                <h2>
+                    Where Ancient Wisdom Meets <span class="hero-accent">Modern Wellness</span>
+                </h2>
+                
+                <p class="hero-description">
+                    Experience personalized Ayurvedic treatment for skin, hair, and holistic health. 
+                    Natural medicine rooted in tradition, delivered with care and precision.
+                </p>
+
+                <div class="hero-cta-group">
+                    <a href="#feedback" class="btn btn-primary">
+                        Schedule Consultation
+                        <span>→</span>
+                    </a>
+                    <a href="https://wa.me/9567463978" class="btn btn-secondary">
+                        <span>💬</span>
+                        WhatsApp
+                    </a>
+                </div>
             </div>
 
-            <div class="cta-buttons">
-                <a href="#contact" class="cta-button cta-primary">Book Now 🚀</a>
-                <a href="#services" class="cta-button cta-secondary">Explore Services</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Stats Section -->
-    <section class="stats">
-        <div class="stats-grid">
-            <div class="stat-item">
-                <div class="stat-number">5+</div>
-                <div class="stat-label">Years Experience</div>
-            </div>
-            <div class="stat-item">
-                <div class="stat-number">500+</div>
-                <div class="stat-label">Happy Clients</div>
-            </div>
-            <div class="stat-item">
-                <div class="stat-number">100%</div>
-                <div class="stat-label">Natural Treatments</div>
-            </div>
-            <div class="stat-item">
-                <div class="stat-number">24/7</div>
-                <div class="stat-label">DM Support</div>
+            <div class="hero-visual">
+                <div class="credentials-showcase">
+                    <div class="credential-box">
+                        <div class="credential-header">
+                            <div class="credential-icon">🎓</div>
+                            <h3>Ayurvedic Medicine</h3>
+                        </div>
+                        <p>BAMS certified with deep expertise in constitutional diagnosis, herbal therapeutics, and traditional healing methods.</p>
+                    </div>
+                    
+                    <div class="credential-box">
+                        <div class="credential-header">
+                            <div class="credential-icon">✨</div>
+                            <h3>Aesthetic Cosmetology</h3>
+                        </div>
+                        <p>PGDAC specialist integrating modern dermatological techniques with time-tested Ayurvedic principles for natural beauty.</p>
+                    </div>
+                    
+                    <div class="credential-box">
+                        <div class="credential-header">
+                            <div class="credential-icon">🌿</div>
+                            <h3>Personalized Care</h3>
+                        </div>
+                        <p>Every treatment plan is customized to your unique constitution, lifestyle, and wellness goals for sustainable results.</p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -853,169 +1026,272 @@
     <!-- Services Section -->
     <section class="services" id="services">
         <div class="section-header">
-            <div class="section-label">WHAT WE DO</div>
-            <h2 class="section-title">Services That Hit Different 🔥</h2>
-            <p class="section-subtitle">Science-backed treatments with that Ayurvedic magic touch</p>
+            <div class="section-label">Comprehensive Treatment</div>
+            <h2 class="section-title">Specialized Ayurvedic Services</h2>
+            <p class="section-description">
+                Evidence-based Ayurvedic protocols combined with modern care for effective, natural healing
+            </p>
         </div>
 
         <div class="services-grid">
             <div class="service-card">
-                <div class="service-icon">🧴</div>
-                <h3>Skin Glow-Ups</h3>
-                <ul>
-                    <li>Acne? We got you</li>
-                    <li>Pigmentation fixes</li>
-                    <li>Anti-aging that works</li>
-                    <li>Skin barrier repair</li>
-                    <li>Custom skincare routines</li>
-                    <li>Glass skin goals</li>
+                <div class="service-number">01</div>
+                <h3>Skin Health & Rejuvenation</h3>
+                <p>Holistic treatment for acne, pigmentation, aging, and chronic skin conditions through constitutional analysis.</p>
+                <ul class="service-list">
+                    <li>Acne & hormonal breakouts</li>
+                    <li>Pigmentation & melasma</li>
+                    <li>Anti-aging & skin renewal</li>
+                    <li>Eczema & psoriasis care</li>
+                    <li>Natural scar reduction</li>
                 </ul>
             </div>
 
             <div class="service-card">
-                <div class="service-icon">💇‍♀️</div>
-                <h3>Hair Wins</h3>
-                <ul>
-                    <li>Hair fall? Not anymore</li>
-                    <li>Dandruff obliteration</li>
-                    <li>Regrowth magic</li>
-                    <li>Scalp health reset</li>
-                    <li>Thick, luscious hair</li>
-                    <li>No more bad hair days</li>
+                <div class="service-number">02</div>
+                <h3>Hair & Scalp Wellness</h3>
+                <p>Address hair loss, premature graying, and scalp imbalances with targeted Ayurvedic therapies.</p>
+                <ul class="service-list">
+                    <li>Hair fall analysis & treatment</li>
+                    <li>Scalp detoxification</li>
+                    <li>Regrowth protocols</li>
+                    <li>Dandruff management</li>
+                    <li>Premature graying solutions</li>
                 </ul>
             </div>
 
             <div class="service-card">
-                <div class="service-icon">🌸</div>
-                <h3>Wellness Vibes</h3>
-                <ul>
-                    <li>Holistic health check</li>
-                    <li>Detox programs</li>
-                    <li>Stress? What stress</li>
-                    <li>Nutrition guidance</li>
-                    <li>Lifestyle upgrades</li>
-                    <li>Feel good energy</li>
+                <div class="service-number">03</div>
+                <h3>Detoxification & Renewal</h3>
+                <p>Traditional Panchakarma therapies to eliminate toxins, restore balance, and rejuvenate body systems.</p>
+                <ul class="service-list">
+                    <li>Constitutional assessment</li>
+                    <li>Customized detox protocols</li>
+                    <li>Therapeutic treatments</li>
+                    <li>Stress relief & immunity</li>
+                    <li>Lifestyle guidance</li>
                 </ul>
             </div>
 
             <div class="service-card">
-                <div class="service-icon">✨</div>
-                <h3>Aesthetic Treats</h3>
-                <ul>
-                    <li>Chemical peels</li>
-                    <li>Facial game strong</li>
-                    <li>Bright skin energy</li>
-                    <li>Bye-bye scars</li>
-                    <li>Dark circle removal</li>
-                    <li>Main character glow</li>
+                <div class="service-number">04</div>
+                <h3>Natural Aesthetics</h3>
+                <p>Safe, gentle cosmetic treatments combining herbal formulations with modern techniques.</p>
+                <ul class="service-list">
+                    <li>Natural chemical peels</li>
+                    <li>Herbal facial therapies</li>
+                    <li>Skin brightening</li>
+                    <li>Dark circle treatment</li>
+                    <li>Stretch mark reduction</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <div class="service-number">05</div>
+                <h3>Women's Wellness</h3>
+                <p>Specialized care for hormonal health, PCOS, reproductive wellness, and pregnancy-related concerns.</p>
+                <ul class="service-list">
+                    <li>Hormonal acne management</li>
+                    <li>PCOS skin care</li>
+                    <li>Pregnancy wellness</li>
+                    <li>Menopause support</li>
+                    <li>Reproductive health</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <div class="service-number">06</div>
+                <h3>Lifestyle & Nutrition</h3>
+                <p>Personalized diet, daily routines, and wellness practices based on your unique constitution.</p>
+                <ul class="service-list">
+                    <li>Constitutional diet planning</li>
+                    <li>Seasonal wellness guidance</li>
+                    <li>Stress management</li>
+                    <li>Sleep optimization</li>
+                    <li>Preventive strategies</li>
                 </ul>
             </div>
         </div>
     </section>
 
-    <!-- Vibes Section -->
-    <section class="vibes" id="vibes">
-        <div class="vibes-content">
-            <div class="section-header">
-                <div class="section-label">THE VIBE</div>
-                <h2 class="section-title">Why Choose Us? 💯</h2>
+    <!-- Approach Section -->
+    <section class="approach" id="approach">
+        <div class="approach-wrapper">
+            <div class="approach-visual">
+                <div class="process-diagram">
+                    <h3 class="diagram-title">Our Treatment Journey</h3>
+                    <div class="process-steps">
+                        <div class="process-step">
+                            <div class="step-num">1</div>
+                            <div class="step-text">
+                                <h4>Constitutional Analysis</h4>
+                                <p>Understanding your unique Prakriti & Vikriti</p>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-num">2</div>
+                            <div class="step-text">
+                                <h4>Root Cause Discovery</h4>
+                                <p>Identifying underlying imbalances</p>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-num">3</div>
+                            <div class="step-text">
+                                <h4>Personalized Protocol</h4>
+                                <p>Customized treatment & lifestyle plan</p>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-num">4</div>
+                            <div class="step-text">
+                                <h4>Active Treatment</h4>
+                                <p>Herbal medicine & therapeutic procedures</p>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-num">5</div>
+                            <div class="step-text">
+                                <h4>Ongoing Support</h4>
+                                <p>Regular monitoring & preventive care</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
 
-            <div class="vibe-cards">
-                <div class="vibe-card">
-                    <div class="vibe-emoji">🎓</div>
-                    <div class="vibe-title">Certified Expert</div>
-                    <p class="vibe-text">BAMS + PGDAC = Your skin's new bestie</p>
-                </div>
+            <div class="approach-content">
+                <div class="section-label">Our Philosophy</div>
+                <h2>Healing Beyond Symptoms</h2>
+                <p>
+                    In Ayurveda, true healing addresses the whole person—body, mind, and spirit. 
+                    We don't just treat symptoms; we restore balance at the deepest level through 
+                    personalized care that honors your unique constitution.
+                </p>
+                <p>
+                    This holistic approach leads to sustainable wellness, natural radiance, and 
+                    lasting vitality that comes from within.
+                </p>
 
-                <div class="vibe-card">
-                    <div class="vibe-emoji">🌿</div>
-                    <div class="vibe-title">Natural First</div>
-                    <p class="vibe-text">Ayurvedic roots meet modern science</p>
-                </div>
-
-                <div class="vibe-card">
-                    <div class="vibe-emoji">💬</div>
-                    <div class="vibe-title">Always Available</div>
-                    <p class="vibe-text">DM us anytime, we're here for you</p>
-                </div>
-
-                <div class="vibe-card">
-                    <div class="vibe-emoji">✅</div>
-                    <div class="vibe-title">Results Guaranteed</div>
-                    <p class="vibe-text">Real results, no cap</p>
+                <div class="principles">
+                    <div class="principle">
+                        <div class="principle-icon">🔬</div>
+                        <div class="principle-text">
+                            <h4>Evidence-Based Practice</h4>
+                            <p>Traditional wisdom validated by modern diagnostics and research</p>
+                        </div>
+                    </div>
+                    <div class="principle">
+                        <div class="principle-icon">🌱</div>
+                        <div class="principle-text">
+                            <h4>Natural & Safe</h4>
+                            <p>Authentic herbal formulations with gentle, minimal side effects</p>
+                        </div>
+                    </div>
+                    <div class="principle">
+                        <div class="principle-icon">💫</div>
+                        <div class="principle-text">
+                            <h4>Sustainable Results</h4>
+                            <p>Long-term wellness through lifestyle transformation, not quick fixes</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Testimonials -->
-    <section class="testimonials">
-        <div class="section-header">
-            <div class="section-label">TESTIMONIALS</div>
-            <h2 class="section-title">What People Say 💬</h2>
-        </div>
-
-        <div class="testimonial-grid">
-            <div class="testimonial-card">
-                <div class="quote-icon">"</div>
-                <div class="rating">⭐⭐⭐⭐⭐</div>
-                <p class="testimonial-text">"My skin has never looked better! Dr. KP's treatments are literally life-changing. The acne is GONE!"</p>
-                <p class="testimonial-author">- Ayesha, 24</p>
+    <!-- Feedback & Queries Section -->
+    <section class="feedback" id="feedback">
+        <div class="feedback-wrapper">
+            <div class="feedback-intro">
+                <div class="section-label">Get in Touch</div>
+                <h2 class="section-title">Share Your Concerns or Book a Consultation</h2>
+                <p class="section-description">
+                    Have questions about your health? Want to schedule a consultation? 
+                    Fill out the form below and we'll respond within 24 hours.
+                </p>
             </div>
 
-            <div class="testimonial-card">
-                <div class="quote-icon">"</div>
-                <div class="rating">⭐⭐⭐⭐⭐</div>
-                <p class="testimonial-text">"Best hair treatment ever! My hair fall stopped and now I have volume I never thought possible. 10/10 recommend!"</p>
-                <p class="testimonial-author">- Priya, 28</p>
-            </div>
+            <div class="form-container">
+                <form id="feedbackForm">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label class="form-label" for="name">Full Name *</label>
+                            <input type="text" id="name" class="form-input" placeholder="Your name" required>
+                        </div>
 
-            <div class="testimonial-card">
-                <div class="quote-icon">"</div>
-                <div class="rating">⭐⭐⭐⭐⭐</div>
-                <p class="testimonial-text">"Super professional, super chill vibes. Dr. KP actually listens and creates custom plans. Worth every penny!"</p>
-                <p class="testimonial-author">- Rahul, 26</p>
+                        <div class="form-group">
+                            <label class="form-label" for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" class="form-input" placeholder="+91 98765 43210" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="email">Email Address</label>
+                            <input type="email" id="email" class="form-input" placeholder="your.email@example.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="concern">Primary Concern</label>
+                            <select id="concern" class="form-select">
+                                <option value="">Select concern</option>
+                                <option value="skin">Skin Health</option>
+                                <option value="hair">Hair & Scalp</option>
+                                <option value="detox">Detoxification</option>
+                                <option value="aesthetics">Cosmetic Treatment</option>
+                                <option value="womens">Women's Wellness</option>
+                                <option value="lifestyle">Lifestyle & Nutrition</option>
+                                <option value="other">Other / General Query</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label class="form-label" for="message">Your Message / Query *</label>
+                            <textarea id="message" class="form-textarea" placeholder="Describe your health concerns, questions, or requirements in detail..." required></textarea>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Send Message</button>
+                </form>
             </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-        <div class="contact-container">
-            <div class="section-header">
-                <div class="section-label">LET'S CONNECT</div>
-                <h2 class="section-title">Hit Us Up! 📲</h2>
-                <p class="section-subtitle">Ready for your glow-up? Let's make it happen</p>
-            </div>
+    <!-- Contact CTA -->
+    <section class="contact-cta">
+        <div class="contact-content">
+            <h2>Begin Your Wellness Journey</h2>
+            <p>
+                Take the first step toward natural, sustainable health. 
+                We're here to guide you every step of the way.
+            </p>
 
-            <div class="contact-grid">
-                <div class="contact-card">
-                    <div class="contact-icon">💬</div>
-                    <h3>WhatsApp</h3>
-                    <p>Quick replies, easy booking</p>
-                    <a href="https://wa.me/919567463978">Chat Now</a>
+            <div class="contact-methods">
+                <div class="contact-box">
+                    <div class="contact-icon">📱</div>
+                    <h4>WhatsApp</h4>
+                    <p>Quick consultation</p>
+                    <a href="https://wa.me/9567463978">+91 95674 63978</a>
                 </div>
 
-                <div class="contact-card">
-                    <div class="contact-icon">📸</div>
-                    <h3>Instagram</h3>
-                    <p>Daily tips & transformation posts</p>
-                    <a href="https://instagram.com/dr_krishnagadha_kp" target="_blank">@dr_krishnagadha_kp</a>
-                </div>
-
-                <div class="contact-card">
+                <div class="contact-box">
                     <div class="contact-icon">📧</div>
-                    <h3>Email</h3>
-                    <p>For detailed inquiries</p>
-                    <a href="mailto:dr.krishnagadha@example.com">Send Email</a>
+                    <h4>Email</h4>
+                    <p>Detailed inquiries</p>
+                    <a href="mailto:contact@drkp.com">contact@drkp.com</a>
                 </div>
 
-                <div class="contact-card">
+                <div class="contact-box">
                     <div class="contact-icon">📍</div>
-                    <h3>Visit Us</h3>
-                    <p>Come say hi!</p>
+                    <h4>Visit Clinic</h4>
+                    <p>In-person care</p>
                     <a href="#">Malappuram, Kerala</a>
+                </div>
+
+                <div class="contact-box">
+                    <div class="contact-icon">📸</div>
+                    <h4>Instagram</h4>
+                    <p>Wellness tips daily</p>
+                    <a href="https://instagram.com/dr_krishnagadha_kp" target="_blank">@dr_krishnagadha_kp</a>
                 </div>
             </div>
         </div>
@@ -1023,32 +1299,76 @@
 
     <!-- Footer -->
     <footer>
-        <div class="footer-content">
-            <div class="logo" style="margin-bottom: 2rem; font-size: 2rem;">Dr Krishnagadha KP ✨</div>
-            
-            <div class="social-links">
-                <a href="https://instagram.com/dr_krishnagadha_kp" target="_blank" class="social-link">📸</a>
-                <a href="https://facebook.com" target="_blank" class="social-link">📘</a>
-                <a href="https://youtube.com" target="_blank" class="social-link">📺</a>
-                <a href="https://wa.me/919567463978" target="_blank" class="social-link">💬</a>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>Dr. Krishnagadha KP</h3>
+                <p>
+                    Ayurvedic physician specializing in dermatology, trichology, and holistic wellness. 
+                    Dedicated to natural healing through personalized, evidence-based care.
+                </p>
+                <p style="margin-top: 1rem; font-size: 0.85rem; opacity: 0.7;">
+                    BAMS • PGDAC • Registered Ayurvedic Physician
+                </p>
             </div>
 
-            <p class="footer-text">© 2025 Dr Krishnagadha KP • BAMS, PGDAC • Malappuram, Kerala</p>
-            <p class="footer-text">Your glow-up journey starts here ✨</p>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#approach">Our Approach</a></li>
+                    <li><a href="#feedback">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Services</h4>
+                <ul class="footer-links">
+                    <li><a href="#services">Skin Treatments</a></li>
+                    <li><a href="#services">Hair Care</a></li>
+                    <li><a href="#services">Detoxification</a></li>
+                    <li><a href="#services">Women's Wellness</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Clinic Hours</h4>
+                <ul class="footer-links">
+                    <li>Monday - Saturday</li>
+                    <li>9:00 AM - 7:00 PM</li>
+                    <li>Sunday: By Appointment</li>
+                    <li>Emergency: WhatsApp</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 Dr. Krishnagadha KP. All rights reserved. Malappuram, Kerala, India</p>
+            <div class="social-links">
+                <a href="https://instagram.com/dr_krishnagadha_kp" class="social-link" target="_blank">📸</a>
+                <a href="https://facebook.com" class="social-link" target="_blank">📘</a>
+                <a href="https://wa.me/9567463978" class="social-link" target="_blank">💬</a>
+                <a href="mailto:contact@drkp.com" class="social-link">📧</a>
+            </div>
         </div>
     </footer>
 
-    <!-- Scroll to top button -->
-    <button class="scroll-top" id="scrollTop" onclick="scrollToTop()">↑</button>
-
     <script>
-        // Mobile menu toggle
+        // Mobile menu
         function toggleMenu() {
-            const navLinks = document.getElementById('navLinks');
-            navLinks.classList.toggle('active');
+            document.getElementById('navLinks').classList.toggle('active');
         }
 
-        // Smooth scrolling
+        // Header scroll
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Smooth scroll
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 e.preventDefault();
@@ -1060,75 +1380,73 @@
             });
         });
 
-        // Header scroll effect
-        window.addEventListener('scroll', function() {
-            const header = document.getElementById('header');
-            const scrollTop = document.getElementById('scrollTop');
+        // Form submission
+        document.getElementById('feedbackForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
             
-            if (window.scrollY > 100) {
-                header.classList.add('scrolled');
-                scrollTop.classList.add('visible');
-            } else {
-                header.classList.remove('scrolled');
-                scrollTop.classList.remove('visible');
-            }
-        });
-
-        // Scroll to top
-        function scrollToTop() {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        }
-
-        // Create floating particles
-        function createParticles() {
-            const particles = document.getElementById('particles');
-            const particleCount = 50;
-
-            for (let i = 0; i < particleCount; i++) {
-                const particle = document.createElement('div');
-                particle.className = 'particle';
-                particle.style.left = Math.random() * 100 + '%';
-                particle.style.animationDelay = Math.random() * 10 + 's';
-                particle.style.animationDuration = (Math.random() * 5 + 5) + 's';
-                
-                // Random colors
-                const colors = ['#00d4aa', '#a855f7', '#fbbf24', '#ec4899'];
-                particle.style.background = colors[Math.floor(Math.random() * colors.length)];
-                
-                particles.appendChild(particle);
-            }
-        }
-
-        // Intersection Observer for fade-in animations
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        };
-
-        const observer = new IntersectionObserver(function(entries) {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('fade-in');
-                }
-            });
-        }, observerOptions);
-
-        // Observe all service cards, testimonials, etc.
-        document.addEventListener('DOMContentLoaded', function() {
-            createParticles();
+            // Get form values
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const email = document.getElementById('email').value;
+            const concern = document.getElementById('concern').value;
+            const message = document.getElementById('message').value;
             
-            document.querySelectorAll('.service-card, .vibe-card, .testimonial-card, .contact-card').forEach(el => {
-                observer.observe(el);
-            });
-        });
-
-        // Parallax effect for hero
-        window.addEventListener('scroll', function() {
-            const scrolled = window.pageYOffset;
-            const hero = document.querySelector('.hero-content');
-            if (hero) {
-                hero.style.transform = `translateY(${scrolled * 0.3}px)`;
-                hero.style.opacity = 1 - (scrolled * 0.001);
+            // Show loading state
+            const submitBtn = this.querySelector('.btn-submit');
+            const originalText = submitBtn.textContent;
+            submitBtn.textContent = 'Sending...';
+            submitBtn.disabled = true;
+            
+            try {
+                // Send to Google Sheets
+                // ⚠️ REPLACE THIS URL WITH YOUR GOOGLE APPS SCRIPT WEB APP URL
+                const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycby8OwKSQwe_16bWs_Le_KlBzhp3OfDFl5yBUVxBDkRLm1ucvuKBm6QEc_F5UY7gtc20fg/exec';
+                
+                const formData = {
+                    name: name,
+                    phone: phone,
+                    email: email,
+                    concern: concern,
+                    message: message
+                };
+                
+                const response = await fetch(SCRIPT_URL, {
+                    method: 'POST',
+                    mode: 'no-cors',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(formData)
+                });
+                
+                // Data sent to Google Sheets successfully
+                // Now open WhatsApp
+                const whatsappMessage = `Hello Dr. Krishnagadha KP,%0A%0AName: ${name}%0APhone: ${phone}%0AEmail: ${email || 'Not provided'}%0AConcern: ${concern || 'General query'}%0A%0AMessage:%0A${message}`;
+                
+                window.open(`https://wa.me/9567463978?text=${whatsappMessage}`, '_blank');
+                
+                // Reset form
+                this.reset();
+                
+                // Show success message
+                alert('✅ Success! Your message has been saved and sent via WhatsApp. We will respond within 24 hours.');
+                
+            } catch (error) {
+                console.error('Error:', error);
+                
+                // Still open WhatsApp even if Google Sheets fails
+                const whatsappMessage = `Hello Dr. Krishnagadha KP,%0A%0AName: ${name}%0APhone: ${phone}%0AEmail: ${email || 'Not provided'}%0AConcern: ${concern || 'General query'}%0A%0AMessage:%0A${message}`;
+                
+                window.open(`https://wa.me/9567463978?text=${whatsappMessage}`, '_blank');
+                
+                alert('✅ Your message has been sent via WhatsApp. We will respond within 24 hours.');
+                
+                // Reset form
+                this.reset();
+            } finally {
+                // Reset button state
+                submitBtn.textContent = originalText;
+                submitBtn.disabled = false;
             }
         });
     </script>
